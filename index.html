@@ -230,6 +230,25 @@
       .tools a {
         position: relative;
       }
+      .account-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 34px;
+        padding: 0 11px;
+        border: 1px solid currentColor;
+        border-radius: 2px;
+        color: inherit;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .04em;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .account-link:hover {
+        color: var(--acid);
+        border-color: var(--acid);
+      }
       #count {
         position: absolute;
         right: -1px;
@@ -1375,7 +1394,7 @@ select{min-width:0}.sort{max-width:100%}.rail button:focus-visible{outline-offse
           <svg><use href="#glass" /></svg></button
         ><a class="icon" aria-label="Wishlist" href="#wishlist"
           ><svg><use href="#heart" /></svg><span id="count" hidden></span></a
-        ><button
+        ><a class="account-link" href="auth.html" aria-label="Sign in or create an account">SIGN IN / JOIN</a><button
           id="menu"
           aria-controls="nav"
           aria-expanded="false"
